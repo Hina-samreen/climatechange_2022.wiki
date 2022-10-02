@@ -1,2 +1,2 @@
-Welcome to the climatechange_2022 wiki!
-[wiki_for_github.docx](https://github.com/Hina-samreen/climatechange_2022/files/9692858/wiki_for_github.docx)
+Please refer to the following file to learn more about the software used:
+[Climate_change_reporter_software_documentation.pdf](https://github.com/Hina-samreen/climatechange_2022/files/9692870/Climate_change_reporter_software_documentation.pdf)
